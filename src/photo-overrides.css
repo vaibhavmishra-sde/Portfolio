@@ -108,6 +108,7 @@
 @keyframes smart-grid-aura{to{opacity:.65;transform:translate(-50%,0) scale(1.12)}}
 @keyframes smart-grid-eye{0%,42%,48%,100%{opacity:.18}45%{opacity:1}}
 .mission-card:nth-child(4) .mission-visual{animation-duration:16s}
+.mission-card:nth-child(4) .mission-visual{background-position:50% 44%}
 .intro-video video{animation-duration:10s}
 .cinematic-nav .mark{display:inline-flex;align-items:center;gap:7px;font:800 clamp(20px,2vw,27px) Unbounded;letter-spacing:-.13em;line-height:1;color:#f3efe6;text-shadow:0 0 22px rgba(243,239,230,.12);transition:transform .25s ease,color .25s ease}.cinematic-nav .mark span{display:inline-grid;place-items:center;width:7px;height:7px;margin:0;color:var(--orange);font-size:0;background:var(--orange);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 14px rgba(255,122,26,.7);transition:transform .25s ease,box-shadow .25s ease}.cinematic-nav .mark:hover{color:#fff;transform:translateY(-2px)}.cinematic-nav .mark:hover span{transform:rotate(45deg) scale(1.15);box-shadow:0 0 20px rgba(255,122,26,.95)}
 @media(max-width:760px){.cinematic-nav .mark{font-size:22px;gap:6px}.cinematic-nav .mark span{width:6px;height:6px}}
