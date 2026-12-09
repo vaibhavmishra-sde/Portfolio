@@ -19,7 +19,6 @@ https://portfolio-vaibhavmishra-sde.vercel.app/
 
 - **Plus Jakarta Sans / JetBrains Mono** — Premium typography
 
-
 The project is intentionally dependency-light: Tailwind utilities handle layout
 and responsive styling, while Framer Motion is used for focused page transitions.
 
