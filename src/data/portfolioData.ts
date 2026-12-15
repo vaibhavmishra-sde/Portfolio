@@ -54,10 +54,10 @@ export const PORTFOLIO_DATA = {
     { title: 'DevOps & Tooling', description: 'Version control with Git, CI/CD awareness, deployment to Vercel/Netlify, and development environment optimization.', icon: 'GitBranch', tags: ['Git', 'GitHub', 'Vercel', 'Vite'] },
   ] as ServiceItem[],
   skillCategories: [
-    { category: 'Frontend', skills: ['JavaScript', 'TypeScript', 'React', 'HTML5', 'CSS3', 'Tailwind CSS'], icon: 'Code2' },
-    { category: 'Backend & Data', skills: ['Python', 'SQL', 'MySQL', 'PostgreSQL', 'Firebase', 'REST APIs'], icon: 'Database' },
-    { category: 'Development Practices', skills: ['Git', 'GitHub', 'Responsive Design', 'Debugging', 'Testing', 'Code Review'], icon: 'Wrench' },
-    { category: 'Tools & Platforms', skills: ['VS Code', 'Vite', 'npm', 'Figma', 'Vercel', 'Netlify'], icon: 'Library' },
+    { category: 'Frontend', skills: ['JavaScript', 'TypeScript', 'React', 'HTML5', 'CSS3', 'DSA'], icon: 'Code2' },
+    { category: 'Backend & Data', skills: ['Python', 'Java', 'Node.js', 'PostgreSQL', 'Firebase', 'REST APIs'], icon: 'Database' },
+    { category: 'Development Practices', skills: ['Git', 'GitHub', 'Responsive Design', 'Debugging', 'Testing', 'Docker'], icon: 'Wrench' },
+    { category: 'Tools & Platforms', skills: ['VS Code', 'Vite', 'npm', 'Kubernetes', 'Vercel', 'C++'], icon: 'Library' },
   ] as SkillCategory[],
   projects: [
     { id: 'portfolio-web-app', number: '01', name: 'Developer Portfolio', technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion'], description: 'A responsive personal portfolio designed to clearly communicate projects, skills, and professional background with premium glassmorphism design.', details: 'Built as a component-driven React application with TypeScript, reusable UI patterns, responsive layouts, interactive project modals, resume preview, and animated micro-interactions powered by Framer Motion.', outcomes: ['Structured a maintainable component architecture with 15+ reusable components', 'Built responsive navigation with scroll spy and accessible interactive controls', 'Implemented glassmorphism design system with custom CSS utilities', 'Used TypeScript data models to keep project content consistent and easy to extend'], githubUrl: 'https://github.com/vaibhavmishra-sde/portfolio', demoUrl: 'https://vaibhavmishra.dev', visualType: 'web_app', character: '/characters/kaneki-bg.jpg', bg: '/characters/kaneki-bg.jpg', glow: '#e2383f', motif: 'crow', eye: { x: 48, y: 22 } },
