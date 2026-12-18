@@ -33,7 +33,7 @@ export default function AliveCharacter({ character, bg, loop, glow, eye, motif, 
   const style = { '--glow': glow, '--eye-x': `${eye.x}%`, '--eye-y': `${eye.y}%`, '--character-bg': bg ? `url(${bg})` : 'none' } as CSSProperties;
   return <div ref={root} className={'alive-character '+(visible ? 'is-visible' : '')+(reduced ? 'is-reduced' : '')} style={style} onPointerMove={pointer} onPointerLeave={reset} aria-label={alt}>
     <div className="alive-aura"/><div className="alive-bg"/>
-    {loop && !videoFailed && !reduced ? <video ref={video} className="alive-image" src={loop} poster={character} muted loop playsInline onError={() => setVideoFailed(true)} aria-label={alt}/> : <img className="alive-image" src={character} alt={alt} onError={(e) => { e.currentTarget.style.opacity = '0'; }} />}
+    {loop && !videoFailed && !reduced ? <video ref={video} className="alive-image" src={loop} poster={character} muted loop playsInline preload="none" onError={() => setVideoFailed(true)} aria-label={alt}/> : <img className="alive-image" src={character} alt={alt} loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.opacity = '0'; }} />}
     <span className="alive-eye"/><div className="alive-particles">{particles.map(p => <i key={p.i} style={{ '--x': `${p.x}%`, '--delay': `${p.delay}s`, '--duration': `${p.duration}s`, '--size': `${p.size}px` } as CSSProperties}>{symbols[motif]}</i>)}</div><span className="alive-shockwave"/>
   </div>;
 }
