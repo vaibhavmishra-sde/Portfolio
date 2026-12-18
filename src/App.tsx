@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import './cinematic.css';
 import './background-video.css';
 import './remove-counter.css';
+import './keyboard-focus.css';
 import { PORTFOLIO_DATA as data } from './data/portfolioData';
 import AliveCharacter from './components/AliveCharacter';
 
