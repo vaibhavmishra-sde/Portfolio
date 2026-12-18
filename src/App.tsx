@@ -3,6 +3,7 @@ import { ArrowUpRight, AtSign, Mail, Menu, X } from 'lucide-react';
 import { motion } from 'framer-motion';
 import './cinematic.css';
 import './background-video.css';
+import './remove-counter.css';
 import { PORTFOLIO_DATA as data } from './data/portfolioData';
 import AliveCharacter from './components/AliveCharacter';
 
