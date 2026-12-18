@@ -1,0 +1,7 @@
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-shell .marquee div,
+  .cinematic-shell .contact-copy h2,
+  .cinematic-shell .grain {
+    animation: none;
+  }
+}
