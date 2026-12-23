@@ -28,7 +28,7 @@
 .skill-panel:before{content:'BUILD';position:absolute;z-index:0;left:50%;top:52%;transform:translate(-50%,-50%);width:128px;height:128px;display:grid;place-items:center;border:1px solid rgba(255,122,26,.42);border-radius:50%;background:radial-gradient(circle,rgba(255,122,26,.22),rgba(10,10,15,.9) 68%);box-shadow:0 0 70px rgba(255,122,26,.18),inset 0 0 35px rgba(255,122,26,.12);color:var(--ink);font:700 13px 'JetBrains Mono';letter-spacing:.2em}
 .skill-panel:after{content:'';position:absolute;z-index:-1;left:50%;top:52%;width:250px;height:250px;transform:translate(-50%,-50%);border:1px dashed rgba(255,122,26,.24);border-radius:50%;animation:skill-orbit 18s linear infinite}
 .skill-panel-head{display:none}
-.skill-panel-foot{display:flex;justify-content:space-between;padding:15px 0;font:10px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.skill-panel-foot{display:none}
 .skill-panel-head{border-bottom:1px solid rgba(243,239,230,.1);color:var(--orange)}
 .skill-panel-foot{border-top:1px solid rgba(243,239,230,.1);letter-spacing:.03em;text-transform:none}
 .skill-cloud{position:relative;z-index:1;padding:52px 0 48px;border:0;background:transparent;box-shadow:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:13px}
