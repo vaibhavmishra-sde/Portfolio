@@ -16,7 +16,7 @@
 
 /* Arsenal: give the toolkit a stronger editorial hierarchy. */
 .arsenal-layout{position:relative;margin-top:clamp(54px,7vw,88px);gap:clamp(48px,8vw,128px);align-items:center}
-.arsenal-watermark{position:absolute;z-index:-1;right:3vw;top:13%;font:800 clamp(220px,34vw,520px)/.7 Unbounded,sans-serif;letter-spacing:-.15em;color:transparent;-webkit-text-stroke:1px rgba(243,239,230,.07);pointer-events:none}
+.arsenal-watermark{display:none}
 .arsenal-kicker{display:flex;align-items:center;gap:10px;margin-bottom:28px;font:10px 'JetBrains Mono';letter-spacing:.16em;color:var(--muted)}
 .arsenal-dot{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 18px var(--orange)}
 .arsenal-intro{padding-top:10px}
