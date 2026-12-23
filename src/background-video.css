@@ -24,14 +24,16 @@
 .arsenal-meta{display:none}
 .arsenal-meta span{display:flex;align-items:center;gap:9px}
 .arsenal-meta b{font-size:22px;font-weight:500;color:var(--orange);letter-spacing:-.06em}
-.skill-panel{position:relative;min-height:390px;padding:12px 0 0;overflow:visible}
+.skill-panel{position:relative;min-height:390px;padding:12px 0 0;overflow:visible;cursor:pointer}
 .skill-panel:before{content:'BUILD';position:absolute;z-index:0;left:50%;top:52%;transform:translate(-50%,-50%);width:128px;height:128px;display:grid;place-items:center;border:1px solid rgba(255,122,26,.42);border-radius:50%;background:radial-gradient(circle,rgba(255,122,26,.22),rgba(10,10,15,.9) 68%);box-shadow:0 0 70px rgba(255,122,26,.18),inset 0 0 35px rgba(255,122,26,.12);color:var(--ink);font:700 13px 'JetBrains Mono';letter-spacing:.2em}
 .skill-panel:after{content:'';position:absolute;z-index:-1;left:50%;top:52%;width:250px;height:250px;transform:translate(-50%,-50%);border:1px dashed rgba(255,122,26,.24);border-radius:50%;animation:skill-orbit 18s linear infinite}
 .skill-panel-head{display:none}
 .skill-panel-foot{display:none}
 .skill-panel-head{border-bottom:1px solid rgba(243,239,230,.1);color:var(--orange)}
 .skill-panel-foot{border-top:1px solid rgba(243,239,230,.1);letter-spacing:.03em;text-transform:none}
-.skill-cloud{position:relative;z-index:1;padding:52px 0 48px;border:0;background:transparent;box-shadow:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:13px}
+.skill-cloud{position:relative;z-index:1;padding:52px 0 48px;border:0;background:transparent;box-shadow:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:13px;opacity:0;visibility:hidden;transform:scale(.82);transition:opacity .45s ease,visibility .45s ease,transform .55s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.skill-panel:hover .skill-cloud,.skill-panel:focus-within .skill-cloud{opacity:1;visibility:visible;transform:scale(1);pointer-events:auto}
+.skill-panel:hover:before,.skill-panel:focus-within:before{content:'TOOLS';box-shadow:0 0 90px rgba(255,122,26,.3),inset 0 0 35px rgba(255,122,26,.16)}
 .skill-cloud span{display:flex;align-items:center;gap:9px;min-height:0;padding:12px 17px!important;border:1px solid rgba(243,239,230,.22);border-radius:999px;background:rgba(12,13,18,.82);font-size:11px;transition:background .3s ease,border-color .3s ease,transform .3s ease;animation:skill-drift 5s ease-in-out infinite}
 .skill-cloud span:nth-child(2n){animation-delay:-1.4s}.skill-cloud span:nth-child(3n){animation-delay:-2.6s}.skill-cloud span:nth-child(4n){animation-delay:-.7s}
 .skill-cloud span i{font-style:normal;font-size:8px;color:var(--orange);opacity:.7}
