@@ -21,7 +21,7 @@
 .arsenal-dot{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 18px var(--orange)}
 .arsenal-intro{padding-top:10px}
 .arsenal-intro h2{max-width:620px}
-.arsenal-meta{display:flex;gap:28px;margin-top:42px;padding-top:18px;border-top:1px solid var(--line);font:10px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.arsenal-meta{display:none}
 .arsenal-meta span{display:flex;align-items:center;gap:9px}
 .arsenal-meta b{font-size:22px;font-weight:500;color:var(--orange);letter-spacing:-.06em}
 .skill-panel{position:relative;min-height:390px;padding:12px 0 0;overflow:visible}
